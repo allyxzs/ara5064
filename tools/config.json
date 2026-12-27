@@ -1,0 +1,33 @@
+{
+ "n": 5064,
+ "name": "Animated Shorts Curator",
+ "function": "animated shorts curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#90e0a8",
+ "layout": "reel",
+ "port": 50640,
+ "defaults": [
+  34.0,
+  8.5,
+  2.0,
+  8.0
+ ],
+ "result": [
+  25.5,
+  3.19,
+  24.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (animated shorts)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"20\" y=\"34\" width=\"80\" height=\"52\" rx=\"8\" fill=\"none\" stroke=\"#90e0a8\" stroke-width=\"6\"/><path d=\"M52 48 l24 12-24 12 Z\" fill=\"#90e0a8\"/><path d=\"M28 34 v52 M92 34 v52 M28 47 h-8 M28 73 h-8 M100 47 h-8 M100 73 h-8\" stroke=\"#90e0a8\" stroke-width=\"5\"/></svg>"
+}
